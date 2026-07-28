@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+int main()
+{
+   char name[20];
+    float price;
+   float discount;
+    int stock;
+  
+   printf("enter  product name:");
+   scanf("%s",name);
+   
+   printf("enter price(in $):");
+   scanf("%f",&price);
+   
+   printf("enter discount:");
+   scanf("%f",&discount);
+   
+   printf("enter stock quantity:");
+   scanf("%d",&stock);
+   
+   printf("--------PRODUCTDETAILS-------------\n");
+   printf("Product name \t \t:\t %s\n",name);
+   printf("Price \t \t \t:\t $%.2f\n",price);
+   printf("disscount \t \t:\t %.2f%\n",discount);
+   printf("stock\t \t \t:\t %d\n",stock);
+ 
+
+    return 0;
+}
